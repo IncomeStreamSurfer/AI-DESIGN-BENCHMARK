@@ -1,5 +1,7 @@
 # AI Design Benchmark
 
+> **Free community:** the current version of this, plus my other Claude Code skills, prompts and courses, is in my free Skool community: https://www.skool.com/iss-ai-automation-school-6342/about
+
 An AI-powered UI component generator that creates high-fidelity design variations in real-time using multiple AI models. Compare design outputs from different LLMs including Google Gemini and any OpenRouter-supported model.
 
 ![AI Design Benchmark](https://img.shields.io/badge/AI-Design%20Tool-blue) ![React](https://img.shields.io/badge/React-19.0-61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6)
